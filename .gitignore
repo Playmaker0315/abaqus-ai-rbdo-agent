@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Abaqus temporary solver files & run directories
+runs/
+*.odb
+*.sim
+*.stt
+*.mdl
+*.prt
+*.com
+*.dat
+*.msg
+*.sta
+*.log
+*.rpy*
+*.jnl
+*.rec
+abaqus.rpy*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,68 @@
+{
+  "n_total": 250,
+  "n_train_pool": 200,
+  "n_test": 50,
+  "n_ensemble_members": 5,
+  "hidden_dim": 96,
+  "training_time_sec": 43.36,
+  "test_metrics": {
+    "max_mises_MPa": {
+      "R2": 0.99699,
+      "MAE": 8.6273,
+      "RMSE": 15.8919,
+      "MAPE_pct": 2.753,
+      "MaxErr_pct": 12.05
+    },
+    "max_disp_mm": {
+      "R2": 0.99231,
+      "MAE": 0.155,
+      "RMSE": 0.56,
+      "MAPE_pct": 1.149,
+      "MaxErr_pct": 10.89
+    },
+    "freq1_Hz": {
+      "R2": 0.9998,
+      "MAE": 0.5376,
+      "RMSE": 0.7465,
+      "MAPE_pct": 0.442,
+      "MaxErr_pct": 4.03
+    },
+    "mass_kg": {
+      "R2": 0.99984,
+      "MAE": 0.0021,
+      "RMSE": 0.003,
+      "MAPE_pct": 0.424,
+      "MaxErr_pct": 4.39
+    }
+  },
+  "train_metrics": {
+    "max_mises_MPa": {
+      "R2": 0.99964,
+      "MAE": 3.4102,
+      "RMSE": 5.5881,
+      "MAPE_pct": 1.17,
+      "MaxErr_pct": 5.03
+    },
+    "max_disp_mm": {
+      "R2": 0.9996,
+      "MAE": 0.0433,
+      "RMSE": 0.1185,
+      "MAPE_pct": 0.524,
+      "MaxErr_pct": 2.99
+    },
+    "freq1_Hz": {
+      "R2": 0.99997,
+      "MAE": 0.2362,
+      "RMSE": 0.2989,
+      "MAPE_pct": 0.17,
+      "MaxErr_pct": 1.02
+    },
+    "mass_kg": {
+      "R2": 0.99997,
+      "MAE": 0.0011,
+      "RMSE": 0.0014,
+      "MAPE_pct": 0.175,
+      "MaxErr_pct": 0.95
+    }
+  }
+}

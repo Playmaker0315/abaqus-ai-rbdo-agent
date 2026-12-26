@@ -1,0 +1,113 @@
+{
+  "optimization": {
+    "constraints": {
+      "max_mises_MPa": 200.0,
+      "max_disp_mm": 2.0,
+      "min_freq1_Hz": 150.0,
+      "uq_sigma": 2.0
+    },
+    "optimal_params": {
+      "W": 60.001,
+      "t_flange": 5.108,
+      "t_rib": 4.68,
+      "L_rib": 47.667,
+      "H_rib": 74.349,
+      "R_hole": 15.0
+    },
+    "surrogate_prediction": {
+      "max_mises_MPa": {
+        "mean": 194.60659790039062,
+        "std": 2.6932272911071777
+      },
+      "max_disp_mm": {
+        "mean": 1.9319133758544922,
+        "std": 0.03262918069958687
+      },
+      "freq1_Hz": {
+        "mean": 203.2128143310547,
+        "std": 1.1320897340774536
+      },
+      "mass_kg": {
+        "mean": 0.5679814219474792,
+        "std": 0.0035727673675864935
+      },
+      "mass_analytical_kg": {
+        "mean": 0.5660559386872767,
+        "std": 0.0
+      }
+    },
+    "optimizer_elapsed_sec": 5.85,
+    "slsqp_success": true
+  },
+  "abaqus_verification": {
+    "status": "OK",
+    "job_name": "opt_verify",
+    "params": {
+      "L": 120.0,
+      "H": 100.0,
+      "W": 60.001,
+      "mount_h": 15.0,
+      "t_flange": 5.108,
+      "t_rib": 4.68,
+      "L_rib": 47.667,
+      "H_rib": 74.349,
+      "R_hole": 15.0,
+      "x_hole": 83.8335,
+      "F_load": 400.0,
+      "mesh_size_requested": 5.8,
+      "mesh_size_used": 5.8
+    },
+    "metrics": {
+      "max_mises_MPa": 199.087,
+      "max_disp_mm": 1.949993,
+      "freq1_Hz": 204.43,
+      "freqs_Hz": [
+        204.43,
+        275.4,
+        709.31
+      ],
+      "mass_kg": 0.566056,
+      "node_count": 532,
+      "elem_count": 478
+    },
+    "elapsed_sec": 2.28
+  },
+  "comparison": {
+    "max_mises_MPa": {
+      "surrogate_mean": 194.6066,
+      "surrogate_std": 2.6932,
+      "abaqus_truth": 199.087,
+      "rel_error_pct": 2.25,
+      "constraint_pass": true
+    },
+    "max_disp_mm": {
+      "surrogate_mean": 1.9319,
+      "surrogate_std": 0.0326,
+      "abaqus_truth": 1.95,
+      "rel_error_pct": 0.93,
+      "constraint_pass": true
+    },
+    "freq1_Hz": {
+      "surrogate_mean": 203.2128,
+      "surrogate_std": 1.1321,
+      "abaqus_truth": 204.43,
+      "rel_error_pct": 0.6,
+      "constraint_pass": true
+    },
+    "mass_kg": {
+      "surrogate_mean": 0.568,
+      "surrogate_std": 0.0036,
+      "abaqus_truth": 0.5661,
+      "rel_error_pct": 0.34,
+      "constraint_pass": true
+    }
+  },
+  "all_constraints_passed": true,
+  "best_lhs_reference": {
+    "sample_id": 140,
+    "mass_kg": 0.626942,
+    "max_mises_MPa": 198.9589,
+    "max_disp_mm": 1.918879,
+    "freq1_Hz": 190.02
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "total_elapsed_sec": 246.54,
+  "initial_train_samples": 200,
+  "final_train_samples": 209,
+  "infill_samples_added": 9,
+  "rounds": [
+    {
+      "round": 0,
+      "n_train": 200,
+      "uq_sigma": 2.0,
+      "optimal_params": {
+        "W": 60.001,
+        "t_flange": 5.108,
+        "t_rib": 4.68,
+        "L_rib": 47.667,
+        "H_rib": 74.349,
+        "R_hole": 15.0
+      },
+      "surrogate_pred": {
+        "max_mises_MPa": {
+          "mean": 194.60659790039062,
+          "std": 2.6932272911071777
+        },
+        "max_disp_mm": {
+          "mean": 1.9319133758544922,
+          "std": 0.03262918069958687
+        },
+        "freq1_Hz": {
+          "mean": 203.2128143310547,
+          "std": 1.1320897340774536
+        },
+        "mass_kg": {
+          "mean": 0.5679814219474792,
+          "std": 0.0035727673675864935
+        },
+        "mass_analytical_kg": {
+          "mean": 0.5660559386872767,
+          "std": 0.0
+        }
+      },
+      "abaqus_truth": {
+        "max_mises_MPa": 199.087,
+        "max_disp_mm": 1.949993,
+        "freq1_Hz": 204.43,
+        "freqs_Hz": [
+          204.43,
+          275.4,
+          709.31
+        ],
+        "mass_kg": 0.566056,
+        "node_count": 532,
+        "elem_count": 478
+      },
+      "mises_rel_err_pct": 2.25,
+      "disp_rel_err_pct": 0.93,
+      "freq1_rel_err_pct": 0.6,
+      "mises_std_MPa": 2.693,
+      "feasible": true,
+      "test_mises_R2": 0.99699,
+      "test_mises_MAPE_pct": 2.753
+    },
+    {
+      "round": 1,
+      "n_train": 203,
+      "uq_sigma": 1.5,
+      "optimal_params": {
+        "W": 60.0,
+        "t_flange": 5.166,
+        "t_rib": 3.024,
+        "L_rib": 74.976,
+        "H_rib": 60.478,
+        "R_hole": 15.0
+      },
+      "surrogate_pred": {
+        "max_mises_MPa": {
+          "mean": 193.23117065429688,
+          "std": 4.528100967407227
+        },
+        "max_disp_mm": {
+          "mean": 1.951462984085083,
+          "std": 0.032449375838041306
+        },
+        "freq1_Hz": {
+          "mean": 190.56576538085938,
+          "std": 1.5904852151870728
+        },
+        "mass_kg": {
+          "mean": 0.5611439943313599,
+          "std": 0.004575351718813181
+        },
+        "mass_analytical_kg": {
+          "mean": 0.560455305774472,
+          "std": 0.0
+        }
+      },
+      "abaqus_truth": {
+        "max_mises_MPa": 203.3485,
+        "max_disp_mm": 1.976285,
+        "freq1_Hz": 189.9,
+        "freqs_Hz": [
+          189.9,
+          263.36,
+          1078.1
+        ],
+        "mass_kg": 0.560455,
+        "node_count": 549,
+        "elem_count": 495
+      },
+      "mises_rel_err_pct": 4.98,
+      "disp_rel_err_pct": 1.26,
+      "freq1_rel_err_pct": 0.35,
+      "mises_std_MPa": 4.528,
+      "feasible": false,
+      "test_mises_R2": 0.99705,
+      "test_mises_MAPE_pct": 2.823
+    },
+    {
+      "round": 2,
+      "n_train": 206,
+      "uq_sigma": 1.2,
+      "optimal_params": {
+        "W": 60.001,
+        "t_flange": 5.158,
+        "t_rib": 3.25,
+        "L_rib": 70.719,
+        "H_rib": 61.349,
+        "R_hole": 14.995
+      },
+      "surrogate_pred": {
+        "max_mises_MPa": {
+          "mean": 198.67947387695312,
+          "std": 1.1259491443634033
+        },
+        "max_disp_mm": {
+          "mean": 1.9838052988052368,
+          "std": 0.013572520576417446
+        },
+        "freq1_Hz": {
+          "mean": 190.5813751220703,
+          "std": 0.3844265937805176
+        },
+        "mass_kg": {
+          "mean": 0.5620096325874329,
+          "std": 0.0012738686054944992
+        },
+        "mass_analytical_kg": {
+          "mean": 0.5612225387552008,
+          "std": 0.0
+        }
+      },
+      "abaqus_truth": {
+        "max_mises_MPa": 204.0962,
+        "max_disp_mm": 1.994216,
+        "freq1_Hz": 190.16,
+        "freqs_Hz": [
+          190.16,
+          264.2,
+          1015.1
+        ],
+        "mass_kg": 0.561223,
+        "node_count": 560,
+        "elem_count": 507
+      },
+      "mises_rel_err_pct": 2.65,
+      "disp_rel_err_pct": 0.52,
+      "freq1_rel_err_pct": 0.22,
+      "mises_std_MPa": 1.126,
+      "feasible": false,
+      "test_mises_R2": 0.99713,
+      "test_mises_MAPE_pct": 2.707
+    }
+  ],
+  "best_verified_design": {
+    "round": 0,
+    "n_train": 200,
+    "uq_sigma": 2.0,
+    "optimal_params": {
+      "W": 60.001,
+      "t_flange": 5.108,
+      "t_rib": 4.68,
+      "L_rib": 47.667,
+      "H_rib": 74.349,
+      "R_hole": 15.0
+    },
+    "surrogate_pred": {
+      "max_mises_MPa": {
+        "mean": 194.60659790039062,
+        "std": 2.6932272911071777
+      },
+      "max_disp_mm": {
+        "mean": 1.9319133758544922,
+        "std": 0.03262918069958687
+      },
+      "freq1_Hz": {
+        "mean": 203.2128143310547,
+        "std": 1.1320897340774536
+      },
+      "mass_kg": {
+        "mean": 0.5679814219474792,
+        "std": 0.0035727673675864935
+      },
+      "mass_analytical_kg": {
+        "mean": 0.5660559386872767,
+        "std": 0.0
+      }
+    },
+    "abaqus_truth": {
+      "max_mises_MPa": 199.087,
+      "max_disp_mm": 1.949993,
+      "freq1_Hz": 204.43,
+      "freqs_Hz": [
+        204.43,
+        275.4,
+        709.31
+      ],
+      "mass_kg": 0.566056,
+      "node_count": 532,
+      "elem_count": 478
+    },
+    "mises_rel_err_pct": 2.25,
+    "disp_rel_err_pct": 0.93,
+    "freq1_rel_err_pct": 0.6,
+    "mises_std_MPa": 2.693,
+    "feasible": true,
+    "test_mises_R2": 0.99699,
+    "test_mises_MAPE_pct": 2.753
+  },
+  "final_test_metrics": {
+    "max_mises_MPa": {
+      "R2": 0.99668,
+      "MAE": 8.3822,
+      "RMSE": 16.6929,
+      "MAPE_pct": 2.704,
+      "MaxErr_pct": 13.46
+    },
+    "max_disp_mm": {
+      "R2": 0.99428,
+      "MAE": 0.1191,
+      "RMSE": 0.483,
+      "MAPE_pct": 0.931,
+      "MaxErr_pct": 9.86
+    },
+    "freq1_Hz": {
+      "R2": 0.99981,
+      "MAE": 0.4919,
+      "RMSE": 0.7178,
+      "MAPE_pct": 0.411,
+      "MaxErr_pct": 3.93
+    },
+    "mass_kg": {
+      "R2": 0.99986,
+      "MAE": 0.0019,
+      "RMSE": 0.0028,
+      "MAPE_pct": 0.398,
+      "MaxErr_pct": 4.07
+    }
+  }
+}

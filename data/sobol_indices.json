@@ -1,0 +1,80 @@
+{
+  "model_used": "surrogate_ensemble_al.pt",
+  "n_base": 2048,
+  "n_total_evaluations": 16384,
+  "elapsed_sec": 0.08,
+  "indices": {
+    "max_mises_MPa": {
+      "S1": {
+        "W": 0.0098,
+        "t_flange": 0.9784,
+        "t_rib": 0.0012,
+        "L_rib": 0.0,
+        "H_rib": 0.0,
+        "R_hole": 0.0007
+      },
+      "ST": {
+        "W": 0.0172,
+        "t_flange": 0.9896,
+        "t_rib": 0.0056,
+        "L_rib": 0.0017,
+        "H_rib": 0.0011,
+        "R_hole": 0.0002
+      }
+    },
+    "max_disp_mm": {
+      "S1": {
+        "W": 0.0095,
+        "t_flange": 0.8805,
+        "t_rib": 0.0002,
+        "L_rib": 0.0069,
+        "H_rib": 0.0312,
+        "R_hole": 0.0004
+      },
+      "ST": {
+        "W": 0.0245,
+        "t_flange": 0.9585,
+        "t_rib": 0.0003,
+        "L_rib": 0.0154,
+        "H_rib": 0.0843,
+        "R_hole": 0.0002
+      }
+    },
+    "freq1_Hz": {
+      "S1": {
+        "W": 0.0004,
+        "t_flange": 0.936,
+        "t_rib": 0.0,
+        "L_rib": 0.003,
+        "H_rib": 0.0535,
+        "R_hole": 0.0017
+      },
+      "ST": {
+        "W": 0.0006,
+        "t_flange": 0.9394,
+        "t_rib": 0.0008,
+        "L_rib": 0.0058,
+        "H_rib": 0.056,
+        "R_hole": 0.0015
+      }
+    },
+    "mass_kg": {
+      "S1": {
+        "W": 0.1471,
+        "t_flange": 0.8221,
+        "t_rib": 0.0059,
+        "L_rib": 0.0035,
+        "H_rib": 0.0038,
+        "R_hole": 0.001
+      },
+      "ST": {
+        "W": 0.1651,
+        "t_flange": 0.8394,
+        "t_rib": 0.006,
+        "L_rib": 0.0034,
+        "H_rib": 0.0036,
+        "R_hole": 0.001
+      }
+    }
+  }
+}
